@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/StringTheoryHookPlacer.ts", "role": "WorldQuery hit-test probe and pinch-to-hook requests", "inputs": [{"name": "useWorldQuery", "type": "boolean"}, {"name": "probeIntervalSec", "type": "number"}, {"name": "probeTimeoutSec", "type": "number"}], "exports": ["StringTheoryHookPlacer"], "concerns": "none"}

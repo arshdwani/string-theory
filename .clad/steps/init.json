@@ -1,0 +1,20 @@
+{
+  "step": "init",
+  "status": "success",
+  "errors": [],
+  "deviations": [
+    "Preview environment switched from Evening Outdoor to Sunlit Room (requested preference) via PreviewPanelTool setConfig on panel 0"
+  ],
+  "retries": 0,
+  "project_ready": true,
+  "project_path": "./StringTheory.esproj",
+  "sik_installed": true,
+  "uikit_installed": true,
+  "blockers": [],
+  "warnings": [
+    "isAuthorized=false: SPECS Text-to-3D, text-to-image, RSG and publish need Lens Studio sign-in",
+    "Blender CLI not found: voxel/rigged-GLB backend unavailable; FAST3D reachable"
+  ],
+  "packages_installed": [],
+  "readiness": "targetPlatform=Spectacles, deviceTracking=World, sikPrefab=true, preview=SPECS 27 / Interactive / Sunlit Room, installedPackages=4 (UIKit 4.0.0, InteractionKit 4.0.0, Motion 4.0.0, +1), node=v26.13.1"
+}

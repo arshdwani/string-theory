@@ -1,0 +1,602 @@
+{
+ "step": "plan",
+ "status": "ok",
+ "errors": [],
+ "deviations": [
+  "Signed out (is_authorized=false): AI-generated models, images, and RSG tokens are unavailable until sign-in; all meshes are code-authored (mesh-builder-scripting) or built-in primitives, as the request notes direct.",
+  "No music: request notes say 'No music' and this is a utility/planning tool.",
+  "StringWire and WalkUnderLine are runtime-rebuilt geometry (shape from StringTheoryCore samplePolyline); their target_size_cm is a nominal default span, not a fixed size.",
+  "Orchestrator decision applied: all 8 mesh assets are runtime MeshBuilder geometry built by StringTheoryGeometry.ts (no GLBs in Assets/GeneratedMeshes); mesh entries carried forward unchanged, their target_size_cm used as procedural build sizes.",
+  "World frame assumption: camera starts at world origin at eye height; stand-in floor at y=-160 (160 cm eye height). When a WorldQuery hit supplies the floor, floorY comes from the hit instead. TODO verify against Sunlit Room in preview."
+ ],
+ "retries": 0,
+ "tier": "interactive",
+ "theme": {
+  "style": "realistic, clean, softly glowing light sources, thin luminous line work",
+  "palette": "warm amber-white bulbs, soft warning red, pale cool-white faint outlines, light grey-cyan accents; no dark fills (additive display)",
+  "mood": "calm, practical, evening warmth"
+ },
+ "assets": [
+  {
+   "type": "mesh",
+   "name": "BistroBulb",
+   "backend": "mesh-builder",
+   "description": "S14-style bistro bulb hanging upside down: short cylindrical socket cap on top, rounded oval glass body below, warm amber-white emissive glass, color swappable to soft red at runtime, base of glass is the bulb bottom used for clearance",
+   "animate": "no",
+   "rest": "held",
+   "target_size_cm": {
+    "x": 5,
+    "y": 11,
+    "z": 5
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "CafeBulb",
+   "backend": "mesh-builder",
+   "description": "G40 globe cafe bulb hanging upside down: small cylindrical socket cap on top, round glass sphere below, warm amber-white emissive glass, color swappable to soft red at runtime",
+   "animate": "no",
+   "rest": "held",
+   "target_size_cm": {
+    "x": 4.5,
+    "y": 7,
+    "z": 4.5
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "FairyLed",
+   "backend": "mesh-builder",
+   "description": "tiny fairy-light LED: a small glowing rice-grain capsule, warm white emissive, color swappable to soft red at runtime",
+   "animate": "no",
+   "rest": "held",
+   "target_size_cm": {
+    "x": 1,
+    "y": 1,
+    "z": 1
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "StringWire",
+   "backend": "mesh-builder",
+   "description": "thin dark-green-grey insulated light-string wire drawn as a slim tube along the catenary polyline from the engine, slightly lightened so it reads on an additive display; rebuilt at runtime per span",
+   "animate": "no",
+   "rest": "held",
+   "target_size_cm": {
+    "x": 400,
+    "y": 0.6,
+    "z": 0.6
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "HookMarker",
+   "backend": "mesh-builder",
+   "description": "small cup hook: a short screw shank pointing into the surface with an open J-shaped curl facing out, pale brushed metal with a faint glow so it reads against a wall",
+   "animate": "no",
+   "rest": "wall_mounted",
+   "target_size_cm": {
+    "x": 3,
+    "y": 4,
+    "z": 3
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "HookRing",
+   "backend": "mesh-builder",
+   "description": "thin flat torus ring seen head-on, pale cyan-white emissive outline marking where a hook is drilled, open center",
+   "animate": "no",
+   "rest": "wall_mounted",
+   "target_size_cm": {
+    "x": 12,
+    "y": 12,
+    "z": 0.8
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "StandInRoom",
+   "backend": "mesh-builder",
+   "description": "faint pale cool-white line outlines of a room corner: two 400x260 cm walls meeting at 90 degrees, a 120 cm wide window outline on one wall, and the floor edges; thin luminous lines only, plus near-invisible hit-test planes for the walls and floor",
+   "animate": "no",
+   "rest": "upright",
+   "target_size_cm": {
+    "x": 400,
+    "y": 260,
+    "z": 400
+   }
+  },
+  {
+   "type": "mesh",
+   "name": "WalkUnderLine",
+   "backend": "mesh-builder",
+   "description": "faint horizontal soft-red luminous line spanning under the string at the walk-under height, very thin",
+   "animate": "no",
+   "rest": "upright",
+   "target_size_cm": {
+    "x": 400,
+    "y": 0.4,
+    "z": 0.4
+   }
+  },
+  {
+   "type": "sfx",
+   "name": "RedChime",
+   "description": "single soft low chime, warm bell tone around 220-330 Hz with gentle attack and ~1.2 s decay, attention without alarm; plays once when red bulb count goes from zero to non-zero"
+  },
+  {
+   "type": "sfx",
+   "name": "HookClick",
+   "description": "short soft muted click, like a small cup hook seating into a wall, ~80 ms, low volume"
+  },
+  {
+   "type": "sfx",
+   "name": "ButtonTap",
+   "description": "very short gentle UI tap, ~50 ms, soft and unobtrusive"
+  },
+  {
+   "type": "icon",
+   "name": "autorenew",
+   "description": "cycle string type button"
+  },
+  {
+   "type": "icon",
+   "name": "undo",
+   "description": "undo last action button"
+  },
+  {
+   "type": "icon",
+   "name": "lightbulb",
+   "description": "Lights mode button"
+  },
+  {
+   "type": "icon",
+   "name": "check_circle",
+   "description": "Done button"
+  },
+  {
+   "type": "icon",
+   "name": "edit",
+   "description": "Edit button on shopping card"
+  },
+  {
+   "type": "icon",
+   "name": "tune",
+   "description": "Plan button that restores controls"
+  },
+  {
+   "type": "icon",
+   "name": "height",
+   "description": "walk-under height slider label"
+  },
+  {
+   "type": "icon",
+   "name": "navigation",
+   "description": "attention arrow pointing toward the lowest red bulb (rotated at runtime)"
+  },
+  {
+   "type": "icon",
+   "name": "shopping_cart",
+   "description": "shopping card header"
+  },
+  {
+   "type": "ui",
+   "name": "StringTheoryUI",
+   "description": "Lazy-follow controls strip, Lights-mode Plan button, Done shopping card, drag length readout, hook ring labels",
+   "elements": [
+    {
+     "element": "hud-panel",
+     "name": "controlsStrip",
+     "description": "Slim lazy-follow strip ~55 cm ahead, 20 cm below eye; holds string-type, Undo, Lights, Done buttons, walk-under slider, and attention row; big targets that highlight on hover",
+     "labels": [
+      "Bistro 7.6 m",
+      "Undo",
+      "Lights",
+      "Done"
+     ],
+     "container": "frame"
+    },
+    {
+     "element": "button",
+     "name": "stringTypeButton",
+     "description": "Cycles bistro, cafe, fairy lights; label shows current type and length from STRING_TYPES",
+     "labels": [
+      "Fairy lights 10.0 m"
+     ],
+     "container": "frame"
+    },
+    {
+     "element": "button",
+     "name": "undoButton",
+     "description": "Removes the last action",
+     "labels": [
+      "Undo"
+     ],
+     "container": "frame"
+    },
+    {
+     "element": "button",
+     "name": "lightsButton",
+     "description": "Enters Lights mode",
+     "labels": [
+      "Lights"
+     ],
+     "container": "frame"
+    },
+    {
+     "element": "button",
+     "name": "doneButton",
+     "description": "Shows shopping card and hook rings",
+     "labels": [
+      "Done"
+     ],
+     "container": "frame"
+    },
+    {
+     "element": "slider",
+     "name": "walkUnderSlider",
+     "description": "Walk-under height 180-240 cm, default 200, with value label",
+     "labels": [
+      "Walk-under",
+      "2.40 m"
+     ],
+     "container": "frame"
+    },
+    {
+     "element": "hud-panel",
+     "name": "attentionRow",
+     "description": "Small arrow at strip edge pointing to lowest red bulb plus one line of text; hidden when nothing is red",
+     "labels": [
+      "12 bulbs under 2.0 m, span 3"
+     ],
+     "container": "none"
+    },
+    {
+     "element": "button",
+     "name": "planButton",
+     "description": "Single small button shown only in Lights mode; restores the controls",
+     "labels": [
+      "Plan"
+     ],
+     "container": "frame"
+    },
+    {
+     "element": "dialog",
+     "name": "shoppingCard",
+     "description": "Card ~1 m ahead at eye height near the plug-end hook, facing user; numbers from planRun: strings to buy, spare length, hook count; Edit button closes it; starts hidden",
+     "labels": [
+      "What to buy",
+      "2 x Bistro string (7.6 m)",
+      "Spare: 12.40 m",
+      "Hooks: 10",
+      "Edit"
+     ],
+     "container": "frame"
+    },
+    {
+     "element": "label",
+     "name": "lengthReadout",
+     "description": "Floating world-space text just under the dragged bulb showing span length; visible only while dragging, fades 1.5 s after release",
+     "labels": [
+      "Span 2: 4.85 m"
+     ],
+     "container": "none"
+    },
+    {
+     "element": "label",
+     "name": "hookLabel",
+     "description": "Small world-space label beside each hook ring, shown after Done; one instance per hook",
+     "labels": [
+      "hook 10, 2.41 m up"
+     ],
+     "container": "none"
+    }
+   ]
+  }
+ ],
+ "music_included": false,
+ "spatial_layout": [
+  {
+   "name": "StandInRoom",
+   "frame": "world",
+   "position_cm": {
+    "x": -150,
+    "y": -160,
+    "z": -300
+   },
+   "size_cm": {
+    "x": 400,
+    "y": 260,
+    "z": 400
+   },
+   "note": "origin = corner on the floor. Back wall z=-300, x -150..250; left wall x=-150, z -300..100; floor plane y=-160. Window 120 wide on back wall centered x=50, sill y=-70, top y=+50. Ceiling line y=+100. Visible by default (showStandIn flag); invisible collider planes on both walls+floor for the hand-ray pinch."
+  },
+  {
+   "name": "HookMarker (per hook)",
+   "frame": "world",
+   "position_cm": {
+    "x": -60,
+    "y": 80,
+    "z": -299
+   },
+   "size_cm": {
+    "x": 3,
+    "y": 4,
+    "z": 3
+   },
+   "note": "example: first hook above window-left at 240 cm up; placed at hit point, offset 1 cm along surface normal; relation: on wall"
+  },
+  {
+   "name": "StringWire + Bulbs (per span)",
+   "frame": "world",
+   "position_cm": {
+    "x": 50,
+    "y": 80,
+    "z": -299
+   },
+   "size_cm": {
+    "x": 400,
+    "y": 40,
+    "z": 1
+   },
+   "note": "runtime: shape from solveSpan/samplePolyline, bulbs from planRun().bulbs, hang bulbDropCm under wire; default dip = defaultLength (8%)"
+  },
+  {
+   "name": "WalkUnderLine",
+   "frame": "world",
+   "position_cm": {
+    "x": 50,
+    "y": 40,
+    "z": -295
+   },
+   "size_cm": {
+    "x": 400,
+    "y": 0.4,
+    "z": 0.4
+   },
+   "note": "y = floorY + walkUnderCm (200 default -> y=+40); spans the run's x/z extent, 4 cm off wall; visible only when tooLowCount>0"
+  },
+  {
+   "name": "BulbDragCollider (lowest bulb per span)",
+   "frame": "world",
+   "position_cm": {
+    "x": 50,
+    "y": 40,
+    "z": -295
+   },
+   "size_cm": {
+    "x": 12,
+    "y": 16,
+    "z": 12
+   },
+   "note": "box collider oversized for big targets, follows lowest bulb of each span; relation: on bulb"
+  },
+  {
+   "name": "LengthReadout",
+   "frame": "world",
+   "position_cm": {
+    "x": 50,
+    "y": 26,
+    "z": -294
+   },
+   "size_cm": {
+    "x": 30,
+    "y": 6,
+    "z": 0.1
+   },
+   "note": "8 cm under the dragged bulb bottom, billboarded to camera; relation: near dragged bulb"
+  },
+  {
+   "name": "ControlsStripRoot",
+   "frame": "camera-relative lazy follow (scene root)",
+   "position_cm": {
+    "x": 0,
+    "y": -20,
+    "z": -55
+   },
+   "size_cm": {
+    "x": 40,
+    "y": 12,
+    "z": 1
+   },
+   "note": "55 cm ahead, 20 cm below eye, faces user; re-centers when yaw offset >30 deg (smooth ~0.4 s). Holds 4 buttons row (type, Undo, Lights, Done) + walk-under slider row + attention row on top edge. Panel plane."
+  },
+  {
+   "name": "AttentionRow",
+   "frame": "local to ControlsStripRoot",
+   "position_cm": {
+    "x": 0,
+    "y": 8,
+    "z": 0.5
+   },
+   "size_cm": {
+    "x": 36,
+    "y": 4,
+    "z": 0.1
+   },
+   "note": "arrow icon at left edge rotated toward lowest red bulb + one line of text; hidden when tooLowCount=0"
+  },
+  {
+   "name": "PlanButtonRoot",
+   "frame": "camera-relative lazy follow (scene root)",
+   "position_cm": {
+    "x": 0,
+    "y": -20,
+    "z": -55
+   },
+   "size_cm": {
+    "x": 10,
+    "y": 5,
+    "z": 1
+   },
+   "note": "Lights mode only; shares the strip pose (mutually exclusive with strip)"
+  },
+  {
+   "name": "ShoppingCardRoot",
+   "frame": "world, set at pressDone",
+   "position_cm": {
+    "x": 0,
+    "y": 0,
+    "z": -100
+   },
+   "size_cm": {
+    "x": 30,
+    "y": 22,
+    "z": 1
+   },
+   "note": "100 cm from camera at eye height, horizontally biased toward plug-end hook (direction lerp 50% camera-forward / toward hooks[0], clamped within +-20 deg of forward), faces user; overlay plane, never co-located with strip (strip at y=-20, z=-55)"
+  },
+  {
+   "name": "HookRing + HookLabel (per hook)",
+   "frame": "world",
+   "position_cm": {
+    "x": -60,
+    "y": 80,
+    "z": -298.5
+   },
+   "size_cm": {
+    "x": 12,
+    "y": 12,
+    "z": 0.8
+   },
+   "note": "ring flush on surface at hook, 1.5 cm off surface; label 'hook N, X.XX m up' 10 cm below ring; shown after Done"
+  }
+ ],
+ "script_plan": {
+  "files": [
+   "Assets/Scripts/StringTheoryMain.ts",
+   "Assets/Scripts/StringTheoryState.ts",
+   "Assets/Scripts/StringTheoryGeometry.ts",
+   "Assets/Scripts/StringTheoryStringView.ts",
+   "Assets/Scripts/StringTheoryHookPlacer.ts",
+   "Assets/Scripts/StringTheoryStandInRoom.ts",
+   "Assets/Scripts/StringTheoryBulbDrag.ts",
+   "Assets/Scripts/StringTheoryAudioController.ts",
+   "Assets/Scripts/StringTheorySceneContracts.ts",
+   "Assets/Scripts/StringTheoryControlsUI.ts",
+   "Assets/Scripts/StringTheoryShoppingCardUI.ts",
+   "Assets/Scripts/StringTheoryWorldLabelsUI.ts",
+   "Assets/Scripts/Core/StringTheoryCore.ts (existing, read-only)"
+  ],
+  "ownership": {
+   "StringTheoryMain.ts": "@component on StringTheoryRoot. Orchestrates; owns no domain state beyond delegating to State. Public LEAF API: getters hooks, spanLengths, plan (RunPlan), tooLowCount, lineVisible, mode ('plan'|'done'|'lights'), cardVisible, ringsCount, readoutText, readoutVisible, typeId, walkUnderCm, floorY; methods placeHookAt(p:vec3):void, beginDrag(spanIndex):void, dragSpanLowestTo(spanIndex,y):void, endDrag():void, pressDone(), pressEdit(), pressLights(), pressPlan(), undo(), cycleType(), setWalkUnder(cm), hitTestAvailable:boolean. After every mutation: plan=planRun(...) -> push to StringView, ControlsUI, WorldLabelsUI; chime when tooLowCount 0->>0.",
+   "StringTheoryState.ts": "Pure TS. hooks:P3[], spanLengths:number[], typeIndex, walkUnderCm, floorY, mode, undo stack of snapshots (place hook, drag, cycle type, slider). addHook uses defaultLength for the new span; setSpanLowestY uses lengthForLowestY clamped to >= chord*(1+tautEpsilon); computePlan() = planRun({hooks,spanLengths,type:STRING_TYPES[typeIndex],floorY,clearanceCm:walkUnderCm}). No scene access.",
+   "StringTheoryGeometry.ts": "Pure MeshBuilder helpers: tube(polyline,radius,sides), sphere, capsule, torus ring, bistroBulb/cafeBulb/fairyLed builders (socket+glass, bottom at local y=-height), hookMarker, lineSegments (thin box/tube) for outlines. Sizes from frozen target_size_cm.",
+   "StringTheoryStringView.ts": "Renders a RunPlan: per-span wire tube from samplePolyline(span,n), pooled bulb objects at plan.bulbs (bulbDropCm below wire, mesh by type id), warm vs red material by bulb.tooLow, hook markers, walk-under line (visible iff tooLowCount>0), hook rings (setRingsVisible). Exposes lowestBulbObject(spanIndex) for BulbDrag and setLightsMode(on) (hides line/rings/markers? markers hidden, wire+bulbs stay).",
+   "StringTheoryHookPlacer.ts": "Tries WorldQueryModule HitTestSession along the IK primary hand ray on pinch; on hit -> onHookRequested(pos, normal, floorY?) ; if no hit since start (or within timeout) marks hitTestAvailable=false and relies on StandInRoom. Ignores pinches over UI/bulb interactables.",
+   "StringTheoryStandInRoom.ts": "@component; builds faint outline lines (walls, window, floor edges) + invisible wall/floor collider planes each with an IK Interactable; onTriggerEnd uses the interactor's targetHitInfo hit point -> emits onSurfacePinched(pos, normal). Exposes floorY. Visible by default (showStandIn input).",
+   "StringTheoryBulbDrag.ts": "Keeps one BoxCollider+Interactable on each span's lowest bulb. onDragStart -> Main.beginDrag(i); onDragUpdate -> Main.dragSpanLowestTo(i, hitY projected on vertical plane through the span); onDragEnd -> Main.endDrag(). Hooks never move.",
+   "StringTheoryAudioController.ts": "playChime(), playHookClick(), playTap(); refs to RedChime/HookClick/ButtonTap AudioTracks.",
+   "StringTheorySceneContracts.ts": "Constants: root names, SFX/icon asset paths, default layout numbers (strip offset, card distance, stand-in dims, eye height).",
+   "StringTheoryControlsUI.ts": "UIKit strip + Plan button + attention row; passive view; lazy follow (>30 deg).",
+   "StringTheoryShoppingCardUI.ts": "UIKit card; passive view; shows planRun numbers via shoppingList/cmText strings formatted by Main.",
+   "StringTheoryWorldLabelsUI.ts": "World-space Text: drag readout (fade 1.5 s after release) and per-hook ring labels; light text, billboarded."
+  },
+  "exposure_plan": {
+   "StringTheoryMain": [
+    "walkUnderDefaultCm 200 (slider 180-240)",
+    "readoutFadeSec 1.5",
+    "showStandIn true",
+    "useWorldQuery true",
+    "tautEpsilon 0.002",
+    "wireSamples 48"
+   ],
+   "StringTheoryStringView": [
+    "warmColor vec4 amber-white",
+    "redColor vec4 soft red",
+    "wireColor vec4 light grey-green",
+    "lineColor vec4 faint red",
+    "ringColor vec4 pale cyan"
+   ],
+   "StringTheoryStandInRoom": [
+    "outlineColor vec4 pale cool-white",
+    "outlineAlpha 0.35",
+    "eyeHeightCm 160"
+   ],
+   "StringTheoryControlsUI": [
+    "followDistanceCm 55",
+    "dropBelowEyeCm 20",
+    "followAngleDeg 30"
+   ],
+   "StringTheoryShoppingCardUI": [
+    "cardDistanceCm 100"
+   ],
+   "StringTheoryAudioController": [
+    "chimeVolume 0.6",
+    "tapVolume 0.4"
+   ]
+  },
+  "invariants": [
+   "All shapes/lengths/type numbers/card numbers from StringTheoryCore (solveSpan, defaultLength, lengthForLowestY, samplePolyline, lowestPoint, planRun, shoppingList, cmText, STRING_TYPES) - no local approximation",
+   "IK/UIKit subscriptions bind in OnStartEvent",
+   "no dark fills; light text"
+  ],
+  "leaf_hooks": "Tests drive Main public API and real IK interactables: StandInRoom wall Interactables (pinch wall -> hook), BulbDrag Interactables, UIKit buttons on strip/card by object name (TypeButton, UndoButton, LightsButton, DoneButton, PlanButton, EditButton, WalkUnderSlider)."
+ },
+ "ui_api": [
+  {
+   "path": "Assets/Scripts/StringTheoryControlsUI.ts",
+   "class_name": "StringTheoryControlsUI",
+   "roots": [
+    "ControlsStripRoot",
+    "PlanButtonRoot"
+   ],
+   "public_methods": [
+    "setTypeLabel(text: string): void",
+    "setWalkUnderCm(cm: number): void",
+    "setAttention(visible: boolean, text: string, targetWorldPos: vec3 | null): void",
+    "setMode(mode: 'plan' | 'done' | 'lights'): void",
+    "setUndoEnabled(enabled: boolean): void",
+    "isStripVisible(): boolean",
+    "isPlanButtonVisible(): boolean",
+    "getAttentionText(): string",
+    "isAttentionVisible(): boolean",
+    "snapToUser(): void"
+   ],
+   "events": [
+    "onCycleType: PublicApi<void>",
+    "onUndo: PublicApi<void>",
+    "onLights: PublicApi<void>",
+    "onDone: PublicApi<void>",
+    "onPlan: PublicApi<void>",
+    "onWalkUnderChanged: PublicApi<number>"
+   ]
+  },
+  {
+   "path": "Assets/Scripts/StringTheoryShoppingCardUI.ts",
+   "class_name": "StringTheoryShoppingCardUI",
+   "roots": [
+    "ShoppingCardRoot"
+   ],
+   "public_methods": [
+    "showCard(data: {title: string, lines: string[], stringsText: string, spareText: string, hooksText: string}, worldPos: vec3, faceToward: vec3): void",
+    "hideCard(): void",
+    "isCardVisible(): boolean",
+    "getCardText(): string"
+   ],
+   "events": [
+    "onEdit: PublicApi<void>"
+   ]
+  },
+  {
+   "path": "Assets/Scripts/StringTheoryWorldLabelsUI.ts",
+   "class_name": "StringTheoryWorldLabelsUI",
+   "roots": [
+    "WorldLabelsRoot"
+   ],
+   "public_methods": [
+    "showReadout(text: string, worldPos: vec3): void",
+    "releaseReadout(fadeSec: number): void",
+    "hideReadout(): void",
+    "getReadoutText(): string",
+    "isReadoutVisible(): boolean",
+    "setHookLabels(labels: {text: string, worldPos: vec3}[]): void",
+    "setHookLabelsVisible(visible: boolean): void",
+    "hookLabelCount(): number"
+   ],
+   "events": []
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+- !<AssetImportMetadata/d3ae335b-39a0-451d-a120-4ed3b3973b6b>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> a2002f7e-e083-4154-8dff-5fa576b703d4
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> a2002f7e-e083-4154-8dff-5fa576b703d4
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> b36e397e-0968-400a-b32d-9a28f2ca1739
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/b36e397e-0968-400a-b32d-9a28f2ca1739>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: bad17d4d-fd95-45db-a84d-f455afc3c7cc
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    colliderSize: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - colliderSize: !<Vec3> {x: 12.000000, y: 16.000000, z: 12.000000}
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - "// @input vec3 colliderSize = {12,16,12}"

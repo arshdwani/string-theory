@@ -1,0 +1,59 @@
+- !<AssetImportMetadata/c9a548ca-1f1d-42c1-becd-466246a997da>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 394af9e9-9adf-4b82-a9ef-c3e05a9f1e30
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 394af9e9-9adf-4b82-a9ef-c3e05a9f1e30
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> e9f0f22a-7895-4c8d-9ba7-e37138f667aa
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/e9f0f22a-7895-4c8d-9ba7-e37138f667aa>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 554fc923-6824-4cbd-93d0-648e7e061244
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    eyeHeightCm: false
+    outlineAlpha: false
+    outlineColor: false
+    showStandIn: false
+    vertexMaterial: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - vertexMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      showStandIn: true
+      outlineColor: !<Vec4> {x: 0.800000, y: 0.900000, z: 1.000000, w: 1.000000}
+      outlineAlpha: 0.350000
+      eyeHeightCm: !<float> 160.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Material vertexMaterial
+    - // @input bool showStandIn = true
+    - "// @input vec4 outlineColor = {0.8,0.9,1,1}"
+    - // @input float outlineAlpha = 0.35
+    - // @input float eyeHeightCm = 160

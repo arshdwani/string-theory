@@ -1,0 +1,18 @@
+{
+  "step": "icon",
+  "status": "partial",
+  "errors": ["IconSelector 'undo' returned success (assetId 604af9ea-d2c2-42c8-b903-83bb53e4486e) on 3 calls (2 at default size, 1 at size 768) but Assets/Icons/undo.png and its .meta were never written to disk; no .meta anywhere in the project references that assetId (stale in-memory asset in Lens Studio)"],
+  "deviations": [],
+  "retries": 2,
+  "imported": [
+    {"name": "autorenew", "path": "Assets/Icons/autorenew.png", "bytes": 18438},
+    {"name": "lightbulb", "path": "Assets/Icons/lightbulb.png", "bytes": 14195},
+    {"name": "check_circle", "path": "Assets/Icons/check_circle.png", "bytes": 16940},
+    {"name": "edit", "path": "Assets/Icons/edit.png", "bytes": 11607},
+    {"name": "tune", "path": "Assets/Icons/tune.png", "bytes": 13883},
+    {"name": "height", "path": "Assets/Icons/height.png", "bytes": 11108},
+    {"name": "navigation", "path": "Assets/Icons/navigation.png", "bytes": 14028},
+    {"name": "shopping_cart", "path": "Assets/Icons/shopping_cart.png", "bytes": 15997}
+  ],
+  "failed_icons": ["undo"]
+}

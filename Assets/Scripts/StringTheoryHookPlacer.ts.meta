@@ -1,0 +1,53 @@
+- !<AssetImportMetadata/9d01a7c1-52c0-4b5a-bf13-d9f0d80490ca>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 0a06c851-4d99-4d43-ba09-ecd4db2038bd
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 0a06c851-4d99-4d43-ba09-ecd4db2038bd
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> f1dae21c-b4b7-4694-8ead-be962e13f579
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/f1dae21c-b4b7-4694-8ead-be962e13f579>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: a9638dfc-9d88-4eba-87cb-87808f34eb31
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    probeIntervalSec: false
+    probeTimeoutSec: false
+    useWorldQuery: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - useWorldQuery: true
+      probeIntervalSec: 0.500000
+      probeTimeoutSec: !<float> 4.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input bool useWorldQuery = true
+    - // @input float probeIntervalSec = 0.25
+    - // @input float probeTimeoutSec = 2

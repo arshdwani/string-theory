@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/StringTheoryBulbDrag.ts", "role": "Pooled per-span drag handles (collider + IK Interactable) emitting begin/move/end drag events with deltaY on the span plane", "inputs": [{"name": "colliderSize", "type": "vec3"}], "exports": ["StringTheoryBulbDrag"], "concerns": "none"}

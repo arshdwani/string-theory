@@ -1,0 +1,80 @@
+- !<AssetImportMetadata/bcbaf238-1588-4258-8493-32a0dcb6cc1e>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 527de580-db67-4661-a0c5-846eefed8c83
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 527de580-db67-4661-a0c5-846eefed8c83
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 8a862e94-3d7e-4034-a868-c5947d3a641e
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/8a862e94-3d7e-4034-a868-c5947d3a641e>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: cfd6547f-fc0c-47cd-a940-39f9b6416e3d
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    audio: false
+    bulbDrag: false
+    cameraObj: false
+    cardUI: false
+    controlsUI: false
+    hookPlacer: false
+    labelsUI: false
+    readoutFadeSec: false
+    standIn: false
+    stringView: false
+    tautEpsilon: false
+    walkUnderDefaultCm: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - controlsUI: !<MappingBased.AssignableType_1> 00000000-0000-0000-0000-000000000000
+      cardUI: !<MappingBased.AssignableType_2> 00000000-0000-0000-0000-000000000000
+      labelsUI: !<MappingBased.AssignableType_3> 00000000-0000-0000-0000-000000000000
+      stringView: !<MappingBased.AssignableType_4> 00000000-0000-0000-0000-000000000000
+      standIn: !<MappingBased.AssignableType_5> 00000000-0000-0000-0000-000000000000
+      hookPlacer: !<MappingBased.AssignableType_6> 00000000-0000-0000-0000-000000000000
+      bulbDrag: !<MappingBased.AssignableType_7> 00000000-0000-0000-0000-000000000000
+      audio: !<MappingBased.AssignableType_8> 00000000-0000-0000-0000-000000000000
+      cameraObj: !<reference.SceneObject> 00000000-0000-0000-0000-000000000000
+      walkUnderDefaultCm: !<float> 0.000000
+      readoutFadeSec: 1.500000
+      tautEpsilon: 0.002000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input AssignableType_1 controlsUI
+    - // @input AssignableType_2 cardUI
+    - // @input AssignableType_3 labelsUI
+    - // @input AssignableType_4 stringView
+    - // @input AssignableType_5 standIn
+    - // @input AssignableType_6 hookPlacer
+    - // @input AssignableType_7 bulbDrag
+    - // @input AssignableType_8 audio
+    - // @input SceneObject cameraObj
+    - // @input float walkUnderDefaultCm
+    - // @input float readoutFadeSec = 1.5
+    - // @input float tautEpsilon = 0.002

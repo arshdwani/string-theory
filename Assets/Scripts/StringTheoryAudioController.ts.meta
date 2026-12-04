@@ -1,0 +1,62 @@
+- !<AssetImportMetadata/8c18e409-1065-4c28-9893-8b7169a2e007>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 1ca9b64f-8d18-4681-90b2-bf99f0081fd7
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 1ca9b64f-8d18-4681-90b2-bf99f0081fd7
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> bc0296c7-6dfe-4372-b4c1-57ecd3986702
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/bc0296c7-6dfe-4372-b4c1-57ecd3986702>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 3f9b8654-1de9-4049-ac70-94cf47eefd0e
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    chimeTrack: false
+    chimeVolume: false
+    hookClickTrack: false
+    hookClickVolume: false
+    tapTrack: false
+    tapVolume: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - chimeTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      hookClickTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      tapTrack: !<reference.AudioTrackAsset> 00000000-0000-0000-0000-000000000000
+      chimeVolume: 0.600000
+      hookClickVolume: 0.500000
+      tapVolume: 0.400000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.AudioTrackAsset chimeTrack
+    - // @input Asset.AudioTrackAsset hookClickTrack
+    - // @input Asset.AudioTrackAsset tapTrack
+    - // @input float chimeVolume = 0.6
+    - // @input float hookClickVolume = 0.5
+    - // @input float tapVolume = 0.4

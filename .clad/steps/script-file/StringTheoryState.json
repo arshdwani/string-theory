@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/StringTheoryState.ts", "role": "Pure-TS editable run state (hooks, span lengths, type, mode) with 64-deep undo and plan computation", "inputs": [], "exports": ["StringTheoryState"], "concerns": "none"}

@@ -1,0 +1,1 @@
+{"path": "Assets/Scripts/StringTheoryGeometry.ts", "role": "Pure MeshBuilder helpers: tubes, bulbs, hook markers, rings", "inputs": [], "exports": ["tubeMesh", "polylineTubesMesh", "bulbMesh", "hookMarkerMesh", "ringMesh", "WARM", "RED", "WIRE", "RGBA", "Mesh"], "concerns": "Mesh is exported as alias of RenderMesh (no global Mesh type exists)."}

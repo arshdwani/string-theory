@@ -1,0 +1,74 @@
+- !<AssetImportMetadata/cac0ce22-70b0-4277-ac50-d0c52f71eba8>
+  ImportedAssetIds:
+    TypeScriptAsset: !<reference> 019c7e64-4740-4c69-adf2-0f2cb9296444
+  ImporterName: TypeScriptAssetImporter
+  PrimaryAsset: !<reference> 019c7e64-4740-4c69-adf2-0f2cb9296444
+  PackageType: NotAPackage
+  LegacyPackagePolicy: ~
+  ExtraData:
+    {}
+  AssetDataMap:
+    TypeScriptAsset: !<own> 1dd70990-7a0e-4f17-a127-42257c4c85cf
+  DependentFiles:
+    []
+  ImporterSettings: !<AssetImporterSettings>
+    {}
+  CompressionSettings: !<own> 00000000-0000-0000-0000-000000000000
+- !<TypeScriptAssetData/1dd70990-7a0e-4f17-a127-42257c4c85cf>
+  SvgIcon: ""
+  SetupScript:
+    code: ""
+  Description: ""
+  VersionMajor: 0
+  VersionMinor: 0
+  VersionPatch: 0
+  VersionPrerelease: ""
+  UpdateOrder: 0
+  RunInEditor: false
+  ComponentUid: 0119f30f-46aa-4835-9323-a312c4c29e87
+  ExportUid: 00000000-0000-0000-0000-000000000000
+  PackagePolicy: CanBeUnpacked
+  ScriptInputsHidden:
+    alarmColor: false
+    clearColor: false
+    dashColor: false
+    grabRingColor: false
+    markerColor: false
+    planRingColor: false
+    ringColor: false
+    vertexMaterial: false
+    wireColor: false
+    wireSamples: false
+  ScriptTypesHidden:
+    {}
+  ReadMe: !<reference> 00000000-0000-0000-0000-000000000000
+  DeclarationFile: !<reference> 00000000-0000-0000-0000-000000000000
+  Tags:
+    []
+  Attachments:
+    []
+  DefaultScriptInputs:
+    - vertexMaterial: !<reference.Material> 00000000-0000-0000-0000-000000000000
+      clearColor: !<Vec4> {x: 1.000000, y: 0.720000, z: 0.250000, w: 1.000000}
+      alarmColor: !<Vec4> {x: 1.000000, y: 0.080000, z: 0.060000, w: 1.000000}
+      dashColor: !<Vec4> {x: 0.900000, y: 0.950000, z: 1.000000, w: 0.400000}
+      planRingColor: !<Vec4> {x: 1.000000, y: 0.950000, z: 0.820000, w: 1.000000}
+      wireColor: !<Vec4> {x: 0.700000, y: 0.800000, z: 0.720000, w: 1.000000}
+      grabRingColor: !<Vec4> {x: 1.000000, y: 0.950000, z: 0.820000, w: 0.550000}
+      ringColor: !<Vec4> {x: 0.600000, y: 0.950000, z: 1.000000, w: 1.000000}
+      markerColor: !<Vec4> {x: 0.850000, y: 0.900000, z: 0.950000, w: 1.000000}
+      wireSamples: !<float> 48.000000
+  ScriptTypes:
+    -
+      {}
+  InputLines:
+    - // @input Asset.Material vertexMaterial
+    - "// @input vec4 clearColor = {1,0.72,0.25,1}"
+    - "// @input vec4 alarmColor = {1,0.08,0.06,1}"
+    - "// @input vec4 dashColor = {0.9,0.95,1,0.6}"
+    - "// @input vec4 planRingColor = {1,0.95,0.82,1}"
+    - "// @input vec4 wireColor = {0.7,0.8,0.72,1}"
+    - "// @input vec4 grabRingColor = {1,0.95,0.82,0.55}"
+    - "// @input vec4 ringColor = {0.6,0.95,1,1}"
+    - "// @input vec4 markerColor = {0.85,0.9,0.95,1}"
+    - // @input float wireSamples = 48

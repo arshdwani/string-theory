@@ -1,0 +1,52 @@
+{
+  "step": "plan-assets",
+  "status": "ok",
+  "errors": [],
+  "deviations": [
+    "Signed out (is_authorized=false): AI-generated models, images, and RSG tokens are unavailable until sign-in; all meshes are code-authored (mesh-builder-scripting) or built-in primitives, as the request notes direct.",
+    "No music: request notes say 'No music' and this is a utility/planning tool.",
+    "StringWire and WalkUnderLine are runtime-rebuilt geometry (shape from StringTheoryCore samplePolyline); their target_size_cm is a nominal default span, not a fixed size."
+  ],
+  "retries": 0,
+  "tier": "interactive",
+  "theme": {
+    "style": "realistic, clean, softly glowing light sources, thin luminous line work",
+    "palette": "warm amber-white bulbs, soft warning red, pale cool-white faint outlines, light grey-cyan accents; no dark fills (additive display)",
+    "mood": "calm, practical, evening warmth"
+  },
+  "assets": [
+    { "type": "mesh", "name": "BistroBulb", "backend": "mesh-builder", "description": "S14-style bistro bulb hanging upside down: short cylindrical socket cap on top, rounded oval glass body below, warm amber-white emissive glass, color swappable to soft red at runtime, base of glass is the bulb bottom used for clearance", "animate": "no", "rest": "held", "target_size_cm": { "x": 5, "y": 11, "z": 5 } },
+    { "type": "mesh", "name": "CafeBulb", "backend": "mesh-builder", "description": "G40 globe cafe bulb hanging upside down: small cylindrical socket cap on top, round glass sphere below, warm amber-white emissive glass, color swappable to soft red at runtime", "animate": "no", "rest": "held", "target_size_cm": { "x": 4.5, "y": 7, "z": 4.5 } },
+    { "type": "mesh", "name": "FairyLed", "backend": "mesh-builder", "description": "tiny fairy-light LED: a small glowing rice-grain capsule, warm white emissive, color swappable to soft red at runtime", "animate": "no", "rest": "held", "target_size_cm": { "x": 1, "y": 1, "z": 1 } },
+    { "type": "mesh", "name": "StringWire", "backend": "mesh-builder", "description": "thin dark-green-grey insulated light-string wire drawn as a slim tube along the catenary polyline from the engine, slightly lightened so it reads on an additive display; rebuilt at runtime per span", "animate": "no", "rest": "held", "target_size_cm": { "x": 400, "y": 0.6, "z": 0.6 } },
+    { "type": "mesh", "name": "HookMarker", "backend": "mesh-builder", "description": "small cup hook: a short screw shank pointing into the surface with an open J-shaped curl facing out, pale brushed metal with a faint glow so it reads against a wall", "animate": "no", "rest": "wall_mounted", "target_size_cm": { "x": 3, "y": 4, "z": 3 } },
+    { "type": "mesh", "name": "HookRing", "backend": "mesh-builder", "description": "thin flat torus ring seen head-on, pale cyan-white emissive outline marking where a hook is drilled, open center", "animate": "no", "rest": "wall_mounted", "target_size_cm": { "x": 12, "y": 12, "z": 0.8 } },
+    { "type": "mesh", "name": "StandInRoom", "backend": "mesh-builder", "description": "faint pale cool-white line outlines of a room corner: two 400x260 cm walls meeting at 90 degrees, a 120 cm wide window outline on one wall, and the floor edges; thin luminous lines only, plus near-invisible hit-test planes for the walls and floor", "animate": "no", "rest": "upright", "target_size_cm": { "x": 400, "y": 260, "z": 400 } },
+    { "type": "mesh", "name": "WalkUnderLine", "backend": "mesh-builder", "description": "faint horizontal soft-red luminous line spanning under the string at the walk-under height, very thin", "animate": "no", "rest": "upright", "target_size_cm": { "x": 400, "y": 0.4, "z": 0.4 } },
+    { "type": "sfx", "name": "RedChime", "description": "single soft low chime, warm bell tone around 220-330 Hz with gentle attack and ~1.2 s decay, attention without alarm; plays once when red bulb count goes from zero to non-zero" },
+    { "type": "sfx", "name": "HookClick", "description": "short soft muted click, like a small cup hook seating into a wall, ~80 ms, low volume" },
+    { "type": "sfx", "name": "ButtonTap", "description": "very short gentle UI tap, ~50 ms, soft and unobtrusive" },
+    { "type": "icon", "name": "autorenew", "description": "cycle string type button" },
+    { "type": "icon", "name": "undo", "description": "undo last action button" },
+    { "type": "icon", "name": "lightbulb", "description": "Lights mode button" },
+    { "type": "icon", "name": "check_circle", "description": "Done button" },
+    { "type": "icon", "name": "edit", "description": "Edit button on shopping card" },
+    { "type": "icon", "name": "tune", "description": "Plan button that restores controls" },
+    { "type": "icon", "name": "height", "description": "walk-under height slider label" },
+    { "type": "icon", "name": "navigation", "description": "attention arrow pointing toward the lowest red bulb (rotated at runtime)" },
+    { "type": "icon", "name": "shopping_cart", "description": "shopping card header" },
+    { "type": "ui", "name": "StringTheoryUI", "description": "Lazy-follow controls strip, Lights-mode Plan button, Done shopping card, drag length readout, hook ring labels", "elements": [
+      { "element": "hud-panel", "name": "controlsStrip", "description": "Slim lazy-follow strip ~55 cm ahead, 20 cm below eye; holds string-type, Undo, Lights, Done buttons, walk-under slider, and attention row; big targets that highlight on hover", "labels": ["Bistro 7.6 m", "Undo", "Lights", "Done"], "container": "frame" },
+      { "element": "button", "name": "stringTypeButton", "description": "Cycles bistro, cafe, fairy lights; label shows current type and length from STRING_TYPES", "labels": ["Fairy lights 10.0 m"], "container": "frame" },
+      { "element": "button", "name": "undoButton", "description": "Removes the last action", "labels": ["Undo"], "container": "frame" },
+      { "element": "button", "name": "lightsButton", "description": "Enters Lights mode", "labels": ["Lights"], "container": "frame" },
+      { "element": "button", "name": "doneButton", "description": "Shows shopping card and hook rings", "labels": ["Done"], "container": "frame" },
+      { "element": "slider", "name": "walkUnderSlider", "description": "Walk-under height 180-240 cm, default 200, with value label", "labels": ["Walk-under", "2.40 m"], "container": "frame" },
+      { "element": "hud-panel", "name": "attentionRow", "description": "Small arrow at strip edge pointing to lowest red bulb plus one line of text; hidden when nothing is red", "labels": ["12 bulbs under 2.0 m, span 3"], "container": "none" },
+      { "element": "button", "name": "planButton", "description": "Single small button shown only in Lights mode; restores the controls", "labels": ["Plan"], "container": "frame" },
+      { "element": "dialog", "name": "shoppingCard", "description": "Card ~1 m ahead at eye height near the plug-end hook, facing user; numbers from planRun: strings to buy, spare length, hook count; Edit button closes it; starts hidden", "labels": ["What to buy", "2 x Bistro string (7.6 m)", "Spare: 12.40 m", "Hooks: 10", "Edit"], "container": "frame" },
+      { "element": "label", "name": "lengthReadout", "description": "Floating world-space text just under the dragged bulb showing span length; visible only while dragging, fades 1.5 s after release", "labels": ["Span 2: 4.85 m"], "container": "none" },
+      { "element": "label", "name": "hookLabel", "description": "Small world-space label beside each hook ring, shown after Done; one instance per hook", "labels": ["hook 10, 2.41 m up"], "container": "none" }
+    ]}
+  ]
+}
